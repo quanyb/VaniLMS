@@ -147,4 +147,4 @@ input[type="text"]:focus, textarea:focus, input[type="datetime-local"]:focus { b
     .print-area { position: absolute; left: 0; top: 0; width: 100%; padding: 0;}
     .lms-layout { box-shadow: none; border: none;}
     .modern-table th, .modern-table td { border: 1px solid #000; padding: 10px;}
-}
+}   
